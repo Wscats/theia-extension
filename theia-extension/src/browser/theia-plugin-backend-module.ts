@@ -10,7 +10,7 @@ export function start(context: theia.PluginContext) {
         id: 'hello-world-example-generated',
         label: "Hello World"
     };
-    context.subscriptions.push(theia.commands.registerCommand(informationMessageTestCommand, (...args: any[]) => {
+    context.subscriptions.push(theia.commands.registerCommand(informationMessageTestCommand, (...args: unknown[]) => {
         theia.window.showInformationMessage('Hello World!');
     }));
 
